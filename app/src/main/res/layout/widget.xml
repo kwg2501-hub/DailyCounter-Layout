@@ -1,0 +1,4 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/widget_background">
+<ImageView android:id="@+id/count" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:contentDescription="Count"/>
+<ImageView android:id="@+id/minus" android:layout_width="32dp" android:layout_height="32dp" android:layout_gravity="bottom|end" android:layout_margin="4dp" android:src="@drawable/widget_minus" android:contentDescription="1 감소"/>
+</FrameLayout>
